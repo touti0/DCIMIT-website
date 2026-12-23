@@ -227,6 +227,29 @@ h6 {
 }
 
 
+/* "Funded by" divider between the DCIMIT and AIRC logos: coloured bar with a vertical word on each side */
+.header .logo .logo-divider {
+  flex-shrink: 0;
+  width: auto;
+  height: 46px;
+  margin-inline: 2px 10px;
+  fill: var(--heading-color);
+  font-family: var(--default-font);
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.header .logo .logo-divider rect {
+  fill: var(--accent-color);
+}
+
+@media (max-width: 575px) {
+  .header .logo .logo-divider {
+    height: 38px;
+    margin-inline: 0 6px;
+  }
+}
+
 .header .logo h1 {
   font-size: 30px;
   margin: 0;
